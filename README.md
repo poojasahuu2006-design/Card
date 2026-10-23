@@ -1,16 +1,49 @@
-# React + Vite
+# 👥 React User Cards — Responsive Team Showcase
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=for-the-badge&logo=netlify)](https://card-from-react.netlify.app/)
+[![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react)](https://react.dev)
+[![Vite](https://img.shields.io/badge/Vite-Fast_Bundler-646CFF?style=for-the-badge&logo=vite)](https://vitejs.dev)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com)
 
-Currently, two official plugins are available:
+A modern, responsive user profile and team showcase application built with **React**, **Vite**, and **Tailwind CSS**, demonstrating clean props handling, modular component design, and responsive grid layouts.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Live Demo
+Experience the live application here: **[card-from-react.netlify.app](https://card-from-react.netlify.app/)**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
+- **Responsive Grid:** Seamless multi-column layout adapting across mobile, tablet, and desktop screens.
+- **Reusable Component Architecture:** Modular `<Usercard />` component driven by custom props (`name`, `role`, `imgsrc`).
+- **Modern Styling:** Styled using Tailwind CSS utility classes with sleek hover and shadow effects.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+- **Frontend:** React 18, Vite
+- **Styling:** Tailwind CSS
+- **Deployment:** Netlify
+
+---
+
+## 💻 Local Setup
+
+```bash
+# Clone the repository
+git clone https://github.com/poojasahuu2006-design/Card.git
+
+# Install dependencies
+npm install
+
+# Run development server
+npm run dev
+```
+
+---
+
+## 👩‍💻 Author
+**Pooja Sahu**  
+- [GitHub](https://github.com/poojasahuu2006-design)
+- [LinkedIn](https://www.linkedin.com/in/pooja-sahu-b6a93b370)
